@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uuid_id" version="2.0">
+    <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+        <dc:identifier opf:scheme="calibre" id="calibre_id">34206b6c-3d05-4d28-8154-2d484cee6320</dc:identifier>
+        <dc:identifier opf:scheme="uuid" id="uuid_id">34206b6c-3d05-4d28-8154-2d484cee6320</dc:identifier>
+        <dc:title>期货大作手风云录—初入期海（中国期货传奇人物逍遥刘强遗作）</dc:title>
+        <dc:creator opf:file-as="逍遥刘强" opf:role="aut">逍遥刘强</dc:creator>
+        <dc:contributor opf:file-as="calibre" opf:role="bkp">calibre (8.2.100) [https://calibre-ebook.com]</dc:contributor>
+        <dc:date>2015-03-31T16:00:00+00:00</dc:date>
+        <dc:publisher>人民东方出版传媒有限公司,东方出版社</dc:publisher>
+        <dc:language>en</dc:language>
+    </metadata>
+    <guide>
+        <reference type="cover" title="Cover" href="cover.jpg"/>
+    </guide>
+</package>
