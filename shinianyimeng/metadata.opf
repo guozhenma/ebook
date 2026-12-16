@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uuid_id" version="2.0">
+    <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+        <dc:identifier opf:scheme="calibre" id="calibre_id">fd90bc2c-8b23-46d6-a91d-407e7448806e</dc:identifier>
+        <dc:identifier opf:scheme="uuid" id="uuid_id">fd90bc2c-8b23-46d6-a91d-407e7448806e</dc:identifier>
+        <dc:title>十年一梦一个操盘手的自白</dc:title>
+        <dc:creator opf:file-as="清泽" opf:role="aut">清泽</dc:creator>
+        <dc:contributor opf:file-as="calibre" opf:role="bkp">calibre (8.2.100) [https://calibre-ebook.com]</dc:contributor>
+        <dc:date>0101-01-01T00:00:00+00:00</dc:date>
+        <dc:language>en</dc:language>
+    </metadata>
+    <guide/>
+</package>
