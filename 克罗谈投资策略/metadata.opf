@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uuid_id" version="2.0">
+    <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+        <dc:identifier opf:scheme="calibre" id="calibre_id">39f0d19b-67e7-431b-869f-326a594b7fc1</dc:identifier>
+        <dc:identifier opf:scheme="uuid" id="uuid_id">39f0d19b-67e7-431b-869f-326a594b7fc1</dc:identifier>
+        <dc:title>克罗谈投资策略</dc:title>
+        <dc:creator opf:file-as="斯坦利•克罗" opf:role="aut">斯坦利•克罗</dc:creator>
+        <dc:contributor opf:file-as="calibre" opf:role="bkp">calibre (8.2.100) [https://calibre-ebook.com]</dc:contributor>
+        <dc:date>1993-12-31T16:00:00+00:00</dc:date>
+        <dc:publisher>中国经济出版社</dc:publisher>
+        <dc:language>en</dc:language>
+    </metadata>
+    <guide>
+        <reference type="cover" title="Cover" href="cover.jpg"/>
+    </guide>
+</package>
