@@ -1,4 +1,8 @@
-<html><head><meta http-equiv="Content-Type" content="text/html;charset=utf-8" /><link href="style.css" rel="stylesheet" type="text/css" /><title>期货大作手风云录—初入期海（中国期货传奇人物逍遥刘强遗作）</title></head><body><div class="bookname1" id="calibre_link-0">
+<html><head><meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="style.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="../reader-mobile.css" />
+<title>期货大作手风云录—初入期海（中国期货传奇人物逍遥刘强遗作）</title></head><body><div class="bookname1" id="calibre_link-0">
   <div class="main">
     <p class="title">期货大作手风云录</p>
 
@@ -4926,7 +4930,8 @@
     markCurrent();
     var current = list.querySelector(".is-current");
     if (current) current.scrollIntoView({ block: "nearest" });
-    search.focus();
+    if (window.matchMedia('(pointer: coarse)').matches) closeBtn.focus();
+    else search.focus();
   }
 
   function closePanel() {

@@ -1,0 +1,141 @@
+/* Include phones in landscape without changing wide desktop layouts. */
+@media screen and (max-width: 640px), screen and (pointer: coarse) and (max-width: 960px) {
+    html {
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+        scroll-padding-top: 1rem;
+    }
+
+    body {
+        margin: 0;
+        padding: 1rem clamp(16px, 5vw, 32px) calc(80px + env(safe-area-inset-bottom));
+        color: #292720;
+        background: #fcfaf6;
+        font-family: "Songti SC", "Noto Serif SC", serif;
+        font-size: clamp(1.0625rem, 4.6vw, 1.125rem);
+        line-height: 1.85;
+    }
+
+    /* Only the original book sections, not the floating chapter panel. */
+    body > div[id^="calibre_link-"] {
+        max-width: 36em;
+        margin-inline: auto;
+        line-height: inherit;
+        overflow-wrap: anywhere;
+    }
+
+    body > div[id^="calibre_link-"] :is(h1, h2) {
+        margin-block: 1.6em 0.8em;
+        font-size: 1.28em;
+        line-height: 1.45;
+        text-align: start;
+        text-wrap: balance;
+    }
+
+    :is(.calibre, .navigation) p {
+        margin-block: 0.7em;
+        line-height: 1.85;
+        word-break: normal;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    .cover img,
+    .kindle-cn-bodycontent-div-alone img {
+        display: block;
+        margin: 0 auto;
+        width: 100%;
+        max-height: 85svh;
+        object-fit: contain;
+    }
+
+    .kindle-cn-table-body {
+        table-layout: fixed;
+        border-collapse: collapse;
+        font-size: 0.875rem;
+        line-height: 1.6;
+    }
+
+    .kindle-cn-table-body td {
+        padding: 0.4em 0.25em;
+        vertical-align: top;
+        overflow-wrap: anywhere;
+    }
+
+    .kindle-cn-table-body td:first-child { width: 4.25em; }
+    .kindle-cn-table-body td:nth-child(2) { width: 2.25em; }
+    .kindle-cn-table-body td:last-child { width: auto; text-align: start; }
+
+    .kindle-cn-toc-level a,
+    nav[type="toc"] li > a {
+        display: block;
+        padding-block: 0.45em;
+        color: #2f5c58;
+        line-height: 1.6;
+        text-decoration: none;
+    }
+
+    nav[type="toc"] ol { padding-inline: 1.6em 0; }
+    nav[type="toc"] .level { padding-inline: 0; }
+    .level li { padding-block: 0; }
+
+    /* 《期货大作手风云录》 */
+    .bookname1 {
+        box-sizing: border-box;
+        height: auto;
+        min-height: calc(100svh - 2rem);
+        justify-content: space-evenly;
+        padding: 0;
+    }
+
+    .bookname1 .main { padding: 0; }
+    .bookname1 .title { margin-top: 0; font-size: 1.7em; }
+    .navigation blockquote { margin: 1em 0; }
+    .navigation .quote p { color: #45635e; text-indent: 0; }
+
+    /* 《十年一梦》 has extra line breaks between paragraphs. */
+    .calibre > br.calibre1 { display: none; }
+    .calibre > p.calibre_1 { text-indent: 0; }
+    .calibre > p.calibre_:first-child {
+        margin-top: 1em;
+        font-size: 1.45em;
+        line-height: 1.5;
+        text-align: center;
+        font-weight: bold;
+        text-wrap: balance;
+    }
+    .calibre > p.calibre_:nth-of-type(2) { text-align: center; }
+    .calibre > p.calibre_[id] { margin-top: 2em; color: #2f5c58; }
+    a[data-reader-toc-entry] { color: #2f5c58; }
+
+    .reader-toc-open {
+        top: auto;
+        bottom: calc(12px + env(safe-area-inset-bottom));
+        left: max(12px, env(safe-area-inset-left));
+        min-height: 44px;
+        padding: 8px 14px;
+    }
+
+    .reader-toc {
+        box-sizing: border-box;
+        height: 100dvh;
+        padding-top: env(safe-area-inset-top);
+        padding-left: env(safe-area-inset-left);
+    }
+
+    .reader-toc-head,
+    .reader-toc-header { padding: 6px 12px 6px 18px; }
+    .reader-toc h2 { font-size: 22px; }
+    .reader-toc-search { padding: 8px 14px; }
+    .reader-toc-close,
+    .reader-toc-search input { min-height: 44px; font-size: 16px; }
+    .reader-toc-nav {
+        min-height: 0;
+        padding-bottom: calc(16px + env(safe-area-inset-bottom));
+        overflow-wrap: anywhere;
+    }
+    .reader-toc-list a { padding-block: 11px; }
+    .reader-toc-sub { font-size: 14px; }
+}

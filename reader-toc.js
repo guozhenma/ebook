@@ -64,6 +64,8 @@
     search.value = '';
     for (const { row } of items) row.hidden = false;
     empty.hidden = true;
+    // Keep the on-screen keyboard closed until the reader taps search.
+    search.autofocus = !window.matchMedia('(pointer: coarse)').matches;
     panel.showModal();
     openButton.setAttribute('aria-expanded', 'true');
     nav.scrollTop = 0;

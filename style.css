@@ -208,24 +208,108 @@ h1 {
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 640px), (pointer: coarse) and (max-height: 500px) and (max-width: 980px) {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
   .library {
-    width: min(100% - 32px, 520px);
-    padding-top: 48px;
+    width: min(calc(100% - 32px), 520px);
+    padding: 28px 0 calc(32px + env(safe-area-inset-bottom));
   }
 
   .masthead {
-    flex-direction: column;
-    align-items: flex-start;
+    position: relative;
+    display: block;
+    margin-bottom: 22px;
+    padding-bottom: 16px;
+  }
+
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.28em;
+    line-height: 18px;
+  }
+
+  .count {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 13px;
+    line-height: 18px;
+    letter-spacing: 0.08em;
+  }
+
+  h1 {
+    font-size: clamp(32px, 9vw, 38px);
+    line-height: 1.15;
+  }
+
+  .lede {
+    margin-top: 8px;
+    font-size: 14px;
+    line-height: 1.5;
   }
 
   .shelf {
-    grid-template-columns: 1fr 1fr;
-    gap: 28px 14px;
+    gap: 24px 14px;
+    padding-top: 0;
+  }
+
+  .cover {
+    flex: none;
+    width: 100%;
+    container-type: inline-size;
+  }
+
+  .cover > * {
+    position: absolute;
+    inset: 0;
+  }
+
+  .cloth {
+    padding: 8% 9% 8% 13%;
+  }
+
+  .cloth-title {
+    font-size: 22px;
+    font-size: clamp(20px, 16cqi, 30px);
+    white-space: nowrap;
+  }
+
+  .meta {
+    padding: 10px 0 0;
   }
 
   .meta h2 {
-    font-size: 16px;
+    font-size: clamp(15px, 4.2vw, 17px);
+    letter-spacing: 0.02em;
+    text-wrap: balance;
+  }
+
+  .meta p {
+    margin-top: 4px;
+  }
+}
+
+@media (pointer: coarse) and (orientation: landscape) and (min-width: 640px) and (max-width: 980px) and (max-height: 500px) {
+  .library {
+    width: calc(100% - 40px);
+    padding-top: 16px;
+  }
+
+  .masthead {
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+  }
+
+  .shelf {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .meta h2 {
+    font-size: clamp(15px, 2.2vw, 17px);
   }
 }
 
