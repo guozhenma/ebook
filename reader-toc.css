@@ -1,0 +1,144 @@
+.reader-toc-open {
+    position: fixed;
+    z-index: 30;
+    top: 20px;
+    left: 20px;
+    padding: 9px 16px;
+    border: 1px solid #2f5c58;
+    border-radius: 999px;
+    color: #f7f3ec;
+    background: #2f5c58;
+    box-shadow: 0 6px 18px rgba(28, 25, 21, 0.18);
+    font: 14px/1.5 system-ui, sans-serif;
+    letter-spacing: 0.12em;
+    cursor: pointer;
+}
+
+.reader-toc-open:hover {
+    background: #244743;
+}
+
+.reader-toc {
+    position: fixed;
+    inset: 0 auto 0 0;
+    box-sizing: border-box;
+    width: min(420px, 100%);
+    max-width: none;
+    height: 100%;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+    color: #1c1915;
+    background: #fbf8f3;
+    box-shadow: 18px 0 40px rgba(48, 32, 16, 0.16);
+    font: 16px/1.45 system-ui, sans-serif;
+}
+
+.reader-toc[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+.reader-toc::backdrop {
+    background: rgba(28, 25, 21, 0.28);
+}
+
+.reader-toc-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 20px 12px;
+    border-bottom: 1px solid rgba(28, 25, 21, 0.12);
+}
+
+.reader-toc-header h2 {
+    margin: 0;
+    color: #2f5c58;
+    font: 600 26px/1.3 "Songti SC", "Noto Serif SC", serif;
+    letter-spacing: 0.18em;
+}
+
+.reader-toc-close {
+    padding: 6px 10px;
+    border: 0;
+    border-radius: 6px;
+    color: #5c5348;
+    background: transparent;
+    font: inherit;
+    cursor: pointer;
+}
+
+.reader-toc-search {
+    padding: 12px 20px 8px;
+}
+
+.reader-toc-search input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #a6a097;
+    border-radius: 8px;
+    background: #fff;
+    font: inherit;
+}
+
+.reader-toc-nav {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+    padding: 6px 10px 20px;
+}
+
+.reader-toc-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.reader-toc-list a,
+.reader-toc-unavailable {
+    display: block;
+    padding: 9px 12px;
+    border-radius: 8px;
+    color: #2f5c58;
+    text-decoration: none;
+}
+
+.reader-toc-close:hover,
+.reader-toc-list a:hover,
+.reader-toc-list a[aria-current] {
+    background: rgba(47, 92, 88, 0.12);
+}
+
+.reader-toc-unavailable,
+.reader-toc-empty {
+    color: #655d54;
+}
+
+.reader-toc-empty {
+    margin: 8px 12px;
+}
+
+.reader-toc-open:focus-visible,
+.reader-toc :focus-visible {
+    outline: 2px solid #8a5a32;
+    outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+    .reader-toc-open {
+        top: auto;
+        bottom: 20px;
+        left: 16px;
+    }
+}
+
+@media print {
+    .reader-toc-open,
+    .reader-toc {
+        display: none !important;
+    }
+}

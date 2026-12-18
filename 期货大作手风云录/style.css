@@ -1353,3 +1353,213 @@
     padding-top: 0
     }
 
+html {
+    scroll-behavior: smooth;
+}
+
+.navigation {
+    scroll-margin-top: 24px;
+}
+
+nav[type="toc"] a.calibre3 {
+    color: #2f5c58;
+    cursor: pointer;
+}
+
+nav[type="toc"] a.calibre3:hover {
+    text-decoration: underline;
+}
+
+.reader-toc-open {
+    position: fixed;
+    z-index: 30;
+    top: 20px;
+    left: 20px;
+    margin: 0;
+    padding: 10px 16px;
+    border: 1px solid rgba(47, 92, 88, 0.28);
+    border-radius: 999px;
+    color: #f7f3ec;
+    background: #2f5c58;
+    box-shadow: 0 10px 24px rgba(28, 25, 21, 0.18);
+    font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Songti SC", sans-serif;
+    font-size: 14px;
+    letter-spacing: 0.22em;
+    text-indent: 0.22em;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.reader-toc-open:hover,
+.reader-toc-open:focus-visible {
+    background: #244743;
+}
+
+.reader-toc-open:focus-visible,
+.reader-toc-close:focus-visible,
+.reader-toc-search input:focus-visible,
+.reader-toc-list a:focus-visible {
+    outline: 2px solid #8a5a32;
+    outline-offset: 2px;
+}
+
+.reader-toc-backdrop {
+    position: fixed;
+    z-index: 40;
+    inset: 0;
+    background: rgba(28, 25, 21, 0.28);
+}
+
+.reader-toc[hidden] {
+    display: none;
+}
+
+.reader-toc {
+    position: fixed;
+    z-index: 50;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    width: min(420px, 100%);
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    color: #1c1915;
+    background: #fbf8f3;
+    box-shadow: 18px 0 40px rgba(48, 32, 16, 0.16);
+    font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Songti SC", sans-serif;
+    text-align: left;
+    word-break: normal;
+}
+
+.reader-toc-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 22px 22px 14px;
+    border-bottom: 1px solid rgba(28, 25, 21, 0.12);
+}
+
+.reader-toc-head h2 {
+    margin: 0;
+    color: #2f5c58;
+    font-family: "Songti SC", "Source Han Serif SC", "Noto Serif SC", "STSong", serif;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 0.28em;
+    line-height: 1;
+}
+
+.reader-toc-close {
+    margin: 0;
+    padding: 6px 10px;
+    border: 0;
+    border-radius: 6px;
+    color: #5c5348;
+    background: transparent;
+    font: inherit;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    cursor: pointer;
+}
+
+.reader-toc-close:hover {
+    color: #1c1915;
+    background: rgba(28, 25, 21, 0.06);
+}
+
+.reader-toc-search {
+    display: block;
+    padding: 14px 22px 8px;
+}
+
+.reader-toc-search-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+}
+
+.reader-toc-search input {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding: 10px 12px;
+    border: 1px solid rgba(28, 25, 21, 0.16);
+    border-radius: 8px;
+    color: #1c1915;
+    background: #fff;
+    font: inherit;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+    text-indent: 0;
+}
+
+.reader-toc-nav {
+    flex: 1;
+    overflow: auto;
+    overscroll-behavior: contain;
+    padding: 6px 10px 28px;
+}
+
+.reader-toc-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.reader-toc-list li[hidden] {
+    display: none;
+}
+
+.reader-toc-list a {
+    display: block;
+    margin: 2px 0;
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: inherit;
+    text-decoration: none;
+}
+
+.reader-toc-list a:hover {
+    background: rgba(47, 92, 88, 0.08);
+}
+
+.reader-toc-list a.is-current {
+    background: rgba(47, 92, 88, 0.14);
+}
+
+.reader-toc-name {
+    display: block;
+    color: #2f5c58;
+    font-family: "Songti SC", "Source Han Serif SC", "Noto Serif SC", "STSong", serif;
+    font-size: 16px;
+    letter-spacing: 0.06em;
+    line-height: 1.4;
+}
+
+.reader-toc-sub {
+    display: block;
+    margin-top: 4px;
+    color: #5c5348;
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+@media (max-width: 640px) {
+    .reader-toc-open {
+        top: auto;
+        bottom: 20px;
+        left: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
