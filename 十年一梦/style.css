@@ -1,44 +1,134 @@
-@page {
-    margin-bottom: 5pt;
-    margin-top: 5pt
-    }
+:root {
+  --paper: #fcfaf5;
+  --ink: #2e2a25;
+  --muted: #706358;
+  --accent: #813d39;
+  --rule: #dfd5c7;
+}
 
-.calibre {
-    display: block;
-    font-size: 1em;
-    margin-bottom: 0;
-    margin-left: 5pt;
-    margin-right: 5pt;
-    margin-top: 0;
-    padding-left: 0;
-    padding-right: 0;
-    text-align: justify
-    }
-.calibre_ {
-    display: block;
-    margin-bottom: 0;
-    margin-left: 0;
-    margin-right: 0;
-    margin-top: 1em;
-    text-indent: 0
-    }
-.calibre_1 {
-    display: block;
-    margin-bottom: 0;
-    margin-left: 0;
-    margin-right: 0;
-    margin-top: 1em;
-    text-indent: 1em
-    }
-.calibre1 {
-    display: block
-    }
-.mbp_pagebreak {
-    display: block;
-    margin-bottom: 0;
-    margin-left: 0;
-    margin-right: 0;
-    margin-top: 0;
-    page-break-after: always
-    }
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
 
+.book {
+  margin: 0 auto;
+  width: calc(100% - clamp(36px, 10vw, 112px));
+  max-width: 36em;
+  padding: clamp(36px, 7vw, 84px) 0 calc(6em + env(safe-area-inset-bottom));
+  font-family: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", "STSong", serif;
+  font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+  line-break: strict;
+}
+
+.book ::selection {
+  background: #ecdbbb;
+}
+
+.book-header {
+  text-align: center;
+  padding-bottom: clamp(28px, 4vw, 52px);
+  border-bottom: 1px solid var(--rule);
+}
+
+.book-header h1 {
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0;
+  letter-spacing: 0.16em;
+  padding-left: 0.16em;
+}
+
+.subtitle {
+  margin: 0.55em 0 0;
+  letter-spacing: 0.15em;
+  color: var(--muted);
+}
+
+.author {
+  margin: 1em 0 0;
+  font-size: 0.9em;
+  color: var(--accent);
+  letter-spacing: 0.2em;
+}
+
+/* The export inserts an extra break between some adjacent paragraphs. */
+.book > br.calibre1 {
+  display: none;
+}
+
+.book > p {
+  margin: 0.8em 0;
+  text-align: justify;
+}
+
+.book h2 {
+  margin: 3em 0 1.2em;
+  scroll-margin-top: 2rem;
+  font-size: 1.45em;
+  line-height: 1.5;
+  text-align: center;
+  text-wrap: balance;
+  break-after: avoid;
+}
+
+.book-header + h2 {
+  margin-top: 1.35em;
+}
+
+.chapter-number {
+  display: block;
+  margin-bottom: 0.5em;
+  font: 500 0.56em/1.6 system-ui, sans-serif;
+  color: var(--accent);
+  letter-spacing: 0.16em;
+}
+
+.book .byline {
+  margin: 0;
+  text-align: right;
+  font-size: 0.9em;
+  color: var(--muted);
+}
+
+.book .contents-note {
+  margin: 0.35em 0;
+  font-size: 0.9em;
+  color: var(--muted);
+}
+
+.book .contents-item {
+  border-top: 1px solid var(--rule);
+  margin: 1em 0 0;
+  padding-top: 0.7em;
+  text-align: left;
+  font-weight: 600;
+}
+
+.book a {
+  color: #2f5c58;
+  text-decoration: none;
+}
+
+.book a:is(:hover, :focus-visible) {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+@media screen and (max-width: 900px) {
+  .reader-toc-open {
+    top: auto;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    left: max(12px, env(safe-area-inset-left));
+  }
+}
+
+@media print {
+  .book { width: auto; max-width: none; padding: 0; font-size: 12pt; }
+  .book h2 { break-before: page; }
+}

@@ -11,7 +11,65 @@
   const numbers = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十',
     '十一', '十二', '十三', '十四', '十五', '十六', '十七', '十八', '十九'];
 
-  for (const entry of paragraphs.slice(contentsStart + 1, chapterStart)) {
+  // Some chapter headings share a paragraph with an export timestamp and the first sentence.
+  function formatHeading(target, id, number) {
+    const heading = document.createElement('h2');
+    heading.id = id;
+    const [title, rest = ''] = text(target).split(/2009-03-10 07:\d{2}/);
+    let body = rest.trim();
+    let name = title;
+    let prefix = '';
+    const next = target.nextElementSibling?.matches('br')
+      ? target.nextElementSibling.nextElementSibling : target.nextElementSibling;
+
+    if (number) {
+      prefix = `第${numbers[number - 1]}章`;
+      name = title.replace(/^(?:十年一梦\s*)?第\S+?\s*章\s*/, '');
+      // Several entries repeat the heading immediately after the date.
+      const repeated = body.match(/^第[\d一二三四五六七八九十]+\s*章\s*(.*)$/);
+      if (repeated && repeated[1] === name) body = '';
+      if (repeated && !repeated[1] && next && text(next) === name) {
+        next.remove();
+        body = '';
+      }
+      if (body === '1995' && next && text(next).startsWith('年')) {
+        next.prepend(body);
+        body = '';
+      }
+    } else if (id.startsWith('preface-') || id === 'appendix') {
+      prefix = id === 'appendix' ? '附录' : title;
+      name = text(next);
+      next.remove();
+      if (body === prefix) body = '';
+    }
+
+    if (prefix) {
+      const label = document.createElement('span');
+      label.className = 'chapter-number';
+      label.textContent = prefix;
+      heading.append(label);
+    }
+    heading.append(name);
+    target.before(heading);
+    if (body) target.textContent = body;
+    else target.remove();
+  }
+
+  // Longer lines starting with a dash also contain prose in this edition.
+  for (const paragraph of chapters) {
+    const line = text(paragraph);
+    if (/^——[^—].{0,21}$/.test(line) && line !== '——重仓交易的危害') {
+      paragraph.classList.add('byline');
+    }
+  }
+
+  formatHeading(paragraphs[contentsStart], 'contents');
+  const entries = paragraphs.slice(contentsStart + 1, chapterStart);
+  for (const entry of entries) {
+    if (/^—+$/.test(text(entry))) {
+      entry.hidden = true;
+      continue;
+    }
     const label = text(entry).replace(/\s*—{3,}\s*\d+$/, '');
     const numbered = label.match(/^(\d+)\s*、/);
     let id;
@@ -34,14 +92,16 @@
         target = chapters.find((paragraph) => text(paragraph) === label);
       }
     } else {
+      entry.classList.add('contents-note');
       continue;
     }
 
+    entry.classList.add('contents-item');
     const indexEntry = document.createElement(target ? 'a' : 'span');
     indexEntry.dataset.readerTocEntry = '';
     indexEntry.textContent = label;
     if (target) {
-      target.id = id;
+      formatHeading(target, id, numbered && Number(numbered[1]));
       indexEntry.href = `#${id}`;
     }
     const pageNumber = text(entry).slice(label.length);
