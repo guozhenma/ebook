@@ -132,6 +132,33 @@ h1 {
   object-fit: contain;
   background: #fff;
 }
+.pdf-cover {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 22px 20px 24px 28px;
+  color: #f8f1e7;
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.2), transparent 18%),
+    linear-gradient(145deg, #526a61 0%, #30483f 55%, #1f332c 100%);
+}
+
+.pdf-label {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  opacity: 0.78;
+}
+
+.pdf-title {
+  align-self: center;
+  font-family: var(--serif);
+  font-size: clamp(22px, 2vw, 30px);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.6;
+  writing-mode: vertical-rl;
+}
 
 .cloth {
   display: flex;
@@ -266,6 +293,17 @@ h1 {
   .cover > * {
     position: absolute;
     inset: 0;
+  }
+
+  .pdf-cover > .pdf-label {
+    inset: 8% 8% auto 13%;
+  }
+
+  .pdf-cover > .pdf-title {
+    inset: 18% 13% 8%;
+    justify-content: center;
+    font-size: clamp(20px, 16cqi, 30px);
+    white-space: nowrap;
   }
 
   .cloth {
