@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uuid_id" version="2.0">
+    <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+        <dc:identifier opf:scheme="calibre" id="calibre_id">8b0441b0-3a98-4efb-949a-a2c6f883e32d</dc:identifier>
+        <dc:identifier opf:scheme="uuid" id="uuid_id">8b0441b0-3a98-4efb-949a-a2c6f883e32d</dc:identifier>
+        <dc:title>笑傲牛熊</dc:title>
+        <dc:creator opf:file-as="史丹·温斯坦" opf:role="aut">史丹·温斯坦</dc:creator>
+        <dc:contributor opf:file-as="calibre" opf:role="bkp">calibre (8.2.100) [https://calibre-ebook.com]</dc:contributor>
+        <dc:date>2021-02-24T16:00:00+00:00</dc:date>
+        <dc:description>Downloaded from Z-Library https://z-library.sk</dc:description>
+        <dc:rights>版权所有，违者必究</dc:rights>
+        <dc:language>en</dc:language>
+        <dc:subject>股票投资-基 本知识Ⅳ</dc:subject>
+    </metadata>
+    <guide>
+        <reference type="cover" title="Cover" href="cover.jpg"/>
+    </guide>
+</package>

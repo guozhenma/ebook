@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f3eee6" />
+    <title>如何解决任何问题 · 如何系列</title>
+    <style>
+      body {
+        margin: 0;
+        color: #1c1915;
+        background: #f3eee6;
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", sans-serif;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 14px max(18px, calc((100% - 900px) / 2));
+        border-bottom: 1px solid rgba(28, 25, 21, .12);
+        background: #f3eee6;
+      }
+      h1 { margin: 0; font-size: 17px; font-weight: 600; }
+      nav { display: flex; gap: 16px; white-space: nowrap; }
+      a { color: #5c5348; font-size: 14px; text-decoration: none; }
+      a:hover, a:focus-visible { text-decoration: underline; }
+      main { max-width: 868px; margin: 24px auto 48px; box-shadow: 0 8px 28px rgba(48, 32, 16, .12); }
+      img { display: block; width: 100%; height: auto; }
+      @media (max-width: 600px) {
+        header { padding: 12px 14px; flex-wrap: wrap; }
+        h1 { font-size: 15px; }
+        nav { gap: 10px; }
+        a { font-size: 12px; }
+        main { margin: 0 auto 24px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>如何解决任何问题</h1>
+      <nav>
+        <a href="../index.html">返回书架</a>
+        <a href="../如何系列/如何解决任何问题.pdf">原始 PDF</a>
+      </nav>
+    </header>
+    <main aria-label="书籍页面">
+      <img src="pages/page-001.jpeg" alt="第 1 页" />
+      <img src="pages/page-002.jpeg" alt="第 2 页" loading="lazy" />
+      <img src="pages/page-003.jpeg" alt="第 3 页" loading="lazy" />
+      <img src="pages/page-004.jpeg" alt="第 4 页" loading="lazy" />
+      <img src="pages/page-005.jpeg" alt="第 5 页" loading="lazy" />
+      <img src="pages/page-006.jpeg" alt="第 6 页" loading="lazy" />
+      <img src="pages/page-007.jpeg" alt="第 7 页" loading="lazy" />
+      <img src="pages/page-008.jpeg" alt="第 8 页" loading="lazy" />
+    </main>
+  </body>
+</html>
