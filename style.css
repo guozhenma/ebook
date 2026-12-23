@@ -104,7 +104,8 @@ h1 {
 }
 
 .more-books[open] .expand-label,
-.more-books:not([open]) .collapse-label {
+.more-books:not([open]) .collapse-label,
+.more-books:not([open]) > .shelf {
   display: none;
 }
 
