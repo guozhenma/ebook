@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uuid_id" version="2.0">
+    <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+        <dc:identifier opf:scheme="calibre" id="calibre_id">92c9837b-b88b-4f5e-ac8c-0cd3e509b70c</dc:identifier>
+        <dc:identifier opf:scheme="uuid" id="uuid_id">92c9837b-b88b-4f5e-ac8c-0cd3e509b70c</dc:identifier>
+        <dc:title>黑天鹅</dc:title>
+        <dc:creator opf:file-as="[美]纳西姆·尼古拉斯·塔勒布" opf:role="aut">[美]纳西姆·尼古拉斯·塔勒布</dc:creator>
+        <dc:contributor opf:file-as="calibre" opf:role="bkp">calibre (8.2.100) [https://calibre-ebook.com]</dc:contributor>
+        <dc:date>2012-05-31T16:00:00+00:00</dc:date>
+        <dc:description>在发现澳大利亚的黑天鹅之前，欧洲人认为天鹅都是白色的，“黑天鹅”曾经是欧洲人言谈与写作中的惯用语，用来指不可能存在的事物，但这个不可动摇的信念随着第一只黑天鹅的出现而崩溃。
+　　黑天鹅的存在寓意着不可预测的重大稀有事件，它在意料之外，却又改变一切。人类总是过度相信经验，而不知道一只黑天鹅的出现就足以颠覆一切。然而，无论是在对股市的预期，还是政府的决策中，黑天鹅都是无法预测的。“9·11”事件、美国的次级贷危机、中国的雪灾，都是如此。
+　　生活中，随机性随处可见，在资本市场也是一样。人们总是以自己有限的生活经验和不堪一击的信念来解释不可预测的事件；即便是精于算计的专业人士，也难保不被随机性愚弄，其实我们应该做的是顺应这种不可知的未来。这本书会教你改变自己的思维方式，把握黑天鹅带来的机会，采取应对策略，从中受益。</dc:description>
+        <dc:publisher>epub掌上书苑</dc:publisher>
+        <dc:rights>本电子书由epubBuilder制作生成，欢迎访问http://www.cnepub.com分享交流海量电子书。
+epubBuilder仅供交流使用，未经授权，不得用于商业用途。</dc:rights>
+        <dc:language>en</dc:language>
+        <dc:subject>经济·管理</dc:subject>
+    </metadata>
+    <guide>
+        <reference type="cover" title="Cover" href="cover.jpg"/>
+    </guide>
+</package>
