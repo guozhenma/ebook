@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uuid_id" version="2.0">
+    <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+        <dc:identifier opf:scheme="calibre" id="calibre_id">5ce1b852-57ec-40c2-b3f8-b4658d6bc72e</dc:identifier>
+        <dc:identifier opf:scheme="uuid" id="uuid_id">5ce1b852-57ec-40c2-b3f8-b4658d6bc72e</dc:identifier>
+        <dc:title>投资最重要的事（"这是一本难得一见的有用的书。"——沃伦巴菲特）</dc:title>
+        <dc:creator opf:file-as="霍华德·马克斯" opf:role="aut">霍华德·马克斯</dc:creator>
+        <dc:contributor opf:file-as="calibre" opf:role="bkp">calibre (8.2.100) [https://calibre-ebook.com]</dc:contributor>
+        <dc:date>2019-01-31T16:00:00+00:00</dc:date>
+        <dc:publisher>中信出版集团</dc:publisher>
+        <dc:language>en</dc:language>
+    </metadata>
+    <guide>
+        <reference type="cover" title="Cover" href="cover.jpg"/>
+    </guide>
+</package>

@@ -1,0 +1,553 @@
+.blockquote {
+    border-bottom-color: #dc793d;
+    border-bottom-style: solid;
+    border-bottom-width: 1px;
+    border-left-color: #dc793d;
+    border-left-style: solid;
+    border-left-width: 1px;
+    border-right-color: #dc793d;
+    border-right-style: solid;
+    border-right-width: 1px;
+    border-top-color: #dc793d;
+    border-top-style: solid;
+    border-top-width: 1px;
+    color: #dc793d;
+    display: block;
+    margin-bottom: 1em;
+    margin-left: 1em;
+    margin-right: 1em;
+    margin-top: 1em;
+    padding-bottom: 0.5em;
+    padding-left: 1em;
+    padding-right: 1em;
+    padding-top: 0.5em
+    }
+.calibre {
+    display: block;
+    font-size: 0.83333em;
+    margin-bottom: 0;
+    margin-left: 5pt;
+    margin-right: 5pt;
+    margin-top: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0
+    }
+.calibre1 {
+    display: block;
+    font-size: 2.4em;
+    line-height: 1.2;
+    margin-bottom: 0.5em;
+    margin-left: 0.5em;
+    margin-right: 0.5em;
+    margin-top: 0.5em
+    }
+.calibre2 {
+    display: block
+    }
+.calibre3 {
+    color: #a0712b;
+    display: block;
+    font-size: 2em;
+    font-weight: normal;
+    line-height: 1.8em;
+    margin-bottom: 1.5em;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 2em;
+    text-align: center;
+    text-indent: 0
+    }
+.calibre4 {
+    color: black;
+    line-height: 1.2
+    }
+.calibre5 {
+    font-family: heiti;
+    font-size: 1em;
+    font-weight: 800
+    }
+.calibre6 {
+    display: block;
+    font-size: 1.55em;
+    font-weight: normal;
+    line-height: 1.2;
+    margin-bottom: 1.2em;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 1.8em;
+    text-align: center;
+    text-indent: 0
+    }
+.calibre7 {
+    display: block;
+    margin-bottom: 0;
+    margin-left: 1em;
+    margin-right: 1em;
+    margin-top: 2em
+    }
+.calibre8 {
+    display: block;
+    font-family: kaiti;
+    font-size: 1.2em;
+    font-weight: normal;
+    letter-spacing: 0;
+    line-height: 1.4em;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0.5em;
+    text-align: justify;
+    text-indent: 2em;
+    text-justify: inter-ideograph
+    }
+.calibre9 {
+    display: block;
+    font-size: 1.2em;
+    letter-spacing: 0;
+    line-height: 1.5em;
+    margin-bottom: 0.5em;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0.5em;
+    text-align: justify;
+    text-indent: 2em;
+    text-justify: inter-ideograph
+    }
+.calibre10 {
+    font-size: 1em;
+    line-height: normal;
+    margin-left: 0.1em;
+    margin-right: 0.1em;
+    vertical-align: super
+    }
+.calibre11 {
+    display: block;
+    font-size: 1em;
+    letter-spacing: 0;
+    line-height: 1.5em;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    text-align: justify;
+    text-indent: 2em;
+    text-justify: inter-ideograph
+    }
+.calibre12 {
+    display: block;
+    font-size: 1.2em;
+    letter-spacing: 0;
+    line-height: 1.5em;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0.5em;
+    text-align: justify;
+    text-indent: 2em;
+    text-justify: inter-ideograph
+    }
+.calibre13 {
+    display: block;
+    font-size: 1.2em;
+    letter-spacing: 0;
+    line-height: 1.5em;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 2em;
+    text-align: justify;
+    text-indent: 2em;
+    text-justify: inter-ideograph
+    }
+.calibre14 {
+    display: block;
+    margin-bottom: 0;
+    margin-left: 1em;
+    margin-right: 1em;
+    margin-top: 1em
+    }
+.calibre15 {
+    height: auto;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    width: auto
+    }
+.calibre16 {
+    display: block;
+    font-family: heiti;
+    font-size: 1em;
+    font-weight: bold;
+    margin-bottom: 1em;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 1em;
+    text-align: center;
+    text-indent: 0
+    }
+.calibre17 {
+    display: block;
+    font-size: 1.2em;
+    letter-spacing: 0;
+    line-height: 1.5em;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 1.5em;
+    text-align: justify;
+    text-indent: 2em;
+    text-justify: inter-ideograph
+    }
+.calibre18 {
+    display: block;
+    margin-bottom: 0;
+    margin-left: 1em;
+    margin-right: 1em;
+    margin-top: 0
+    }
+.center {
+    display: block;
+    font-size: 1.2em;
+    letter-spacing: 0;
+    line-height: 1.5em;
+    margin-bottom: 0.5em;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0.5em;
+    text-align: center;
+    text-indent: 0;
+    text-justify: inter-ideograph
+    }
+.center-zs {
+    display: block;
+    font-size: 1.2em;
+    letter-spacing: 0;
+    line-height: 1.5em;
+    margin-bottom: 1em;
+    margin-left: 1em;
+    margin-right: 1em;
+    margin-top: 1em;
+    text-align: center;
+    text-indent: 0;
+    text-justify: inter-ideograph
+    }
+.center1 {
+    display: block;
+    font-size: 1.2em;
+    letter-spacing: 0;
+    line-height: 1.5em;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0.5em;
+    text-align: center;
+    text-indent: 0;
+    text-justify: inter-ideograph
+    }
+.chatu {
+    display: block;
+    font-family: songti;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 1.5em;
+    text-align: center
+    }
+.chubanshe {
+    display: block;
+    font-family: fzlth;
+    font-size: 1em;
+    margin-top: 5em;
+    text-align: center;
+    width: 100%
+    }
+.dingwei-r {
+    border-bottom-color: #dc793d;
+    border-bottom-style: solid;
+    border-bottom-width: 1px;
+    border-left-color: #dc793d;
+    border-left-style: solid;
+    border-left-width: 1px;
+    border-right-color: #dc793d;
+    border-right-style: solid;
+    border-right-width: 1px;
+    border-top-color: #dc793d;
+    border-top-style: solid;
+    border-top-width: 1px;
+    color: #dc793d;
+    display: block;
+    margin-bottom: 3em;
+    padding-bottom: 0.5em;
+    padding-left: 2em;
+    padding-right: 1em;
+    padding-top: 0.5em
+    }
+.fnote {
+    border-top-color: gray;
+    border-top-style: solid;
+    border-top-width: 1px;
+    display: block;
+    font-size: 0.9em;
+    line-height: 1.5em;
+    margin-bottom: 0;
+    margin-top: 2em;
+    padding-top: 0.5em;
+    text-align: justify;
+    text-indent: 2em
+    }
+.fnote1 {
+    border-top-color: currentColor;
+    border-top-style: none;
+    border-top-width: 0;
+    display: block;
+    font-size: 0.9em;
+    line-height: 1.5em;
+    margin-bottom: 0;
+    margin-top: 0.5em;
+    padding-top: 0;
+    text-align: justify;
+    text-indent: 2em
+    }
+.h-pic {
+    height: 1em;
+    margin-bottom: 0;
+    margin-left: 0.1em;
+    margin-right: 0.1em;
+    margin-top: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    vertical-align: middle;
+    width: auto
+    }
+.hidden {
+    color: #a0712b;
+    display: none;
+    font-size: 2em;
+    font-weight: normal;
+    line-height: 1.8em;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    text-align: center;
+    text-indent: 0
+    }
+.italic {
+    font-style: italic
+    }
+.juzhong {
+    display: block;
+    margin-bottom: auto;
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 40%
+    }
+.kaiti {
+    display: block;
+    font-family: kaiti;
+    font-size: 1.55em;
+    line-height: 1.2;
+    text-indent: 0
+    }
+.kaiti1 {
+    display: block;
+    font-family: kaiti;
+    margin-top: 1.5em
+    }
+.kaiti2 {
+    display: block;
+    font-family: kaiti
+    }
+.kaiti3 {
+    display: block;
+    font-family: kaiti;
+    font-size: 1.2em;
+    letter-spacing: 0;
+    line-height: 1.5em;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0.5em;
+    text-align: justify;
+    text-indent: 2em;
+    text-justify: inter-ideograph
+    }
+.kaiti4 {
+    display: block;
+    font-family: kaiti;
+    font-size: 1.2em;
+    letter-spacing: 0;
+    line-height: 1.5em;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0.5em;
+    text-align: right;
+    text-indent: 2em;
+    text-justify: inter-ideograph
+    }
+.kaiti5 {
+    display: block;
+    font-family: kaiti;
+    font-size: 1.2em;
+    letter-spacing: 0;
+    line-height: 1.5em;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 2em;
+    text-align: justify;
+    text-indent: 2em;
+    text-justify: inter-ideograph
+    }
+.konghang {
+    display: block;
+    font-size: 1.2em;
+    height: 1.5em;
+    letter-spacing: 0;
+    line-height: 1.5em;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    text-align: justify;
+    text-indent: 2em;
+    text-justify: inter-ideograph
+    }
+.kt-lk {
+    display: block;
+    font-family: kaiti;
+    font-size: 1.2em;
+    letter-spacing: 0;
+    line-height: 1.5em;
+    margin-bottom: 1.3em;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0.5em;
+    padding-bottom: 0;
+    padding-left: 2em;
+    padding-right: 2em;
+    padding-top: 0;
+    text-align: right;
+    text-indent: 0;
+    text-justify: inter-ideograph
+    }
+.kt-lk1 {
+    display: block;
+    font-family: kaiti;
+    font-size: 1.2em;
+    letter-spacing: 0;
+    line-height: 1.5em;
+    margin-bottom: 1.3em;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 1.5em;
+    padding-bottom: 0;
+    padding-left: 2em;
+    padding-right: 2em;
+    padding-top: 0;
+    text-align: right;
+    text-indent: 0;
+    text-justify: inter-ideograph
+    }
+.noindent {
+    display: block;
+    font-family: kaiti;
+    font-size: 1.2em;
+    font-weight: normal;
+    letter-spacing: 0;
+    line-height: 1.4em;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0.5em;
+    text-align: justify;
+    text-indent: 0;
+    text-justify: inter-ideograph
+    }
+.right {
+    display: block;
+    font-family: kaiti;
+    font-size: 1.2em;
+    font-weight: normal;
+    letter-spacing: 0;
+    line-height: 1.4em;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0.5em;
+    text-align: right;
+    text-indent: 2em;
+    text-justify: inter-ideograph
+    }
+.sgc-toc-level {
+    display: block;
+    font-family: heiti;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 1em;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 1em
+    }
+.shuming {
+    display: block;
+    font-family: songti;
+    padding-top: 30%;
+    text-align: center;
+    text-indent: 0
+    }
+.width {
+    height: auto;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    width: 60%
+    }
+
+@page {
+    margin-bottom: 5pt;
+    margin-top: 5pt
+    }
+@font-face {
+    font-family: "fzlth";
+    src: local("微软雅黑"), local("黑体"), local("hei"), local("MYing Hei S"), url(OEBPS/XXXXXXXXXXXXXXXX), local("Heiti"), local("Heiti SC"), local("Heiti TC"), local("STHeiti"), local("DK-HEITI"), local("Sans-serif")
+    }
+@font-face {
+    font-family: "heiti";
+    src: local("微软雅黑"), local("黑体"), local("hei"), local("MYing Hei S"), local("Helvetica"), local("Heiti"), local("Heiti SC"), local("Heiti TC"), local("STHeiti"), local("DroidSansFallback"), local("DK-HEITI"), local("Sans-serif"), local("Monospace")
+    }
+@font-face {
+    font-family: "songti";
+    src: local("华文中宋"), local("宋体"), local("STSong"), local("song"), local("STSong"), local("Song S"), local("Songti"), local("Songti SC"), local("Songti TC"), local("Times New Roman"), url(OEBPS/XXXXXXXXXXXXXXXX), local("DK-SONGTI"), local("Serif")
+    }
+@font-face {
+    font-family: "kaiti";
+    src: local("楷体"), local("楷体_GB2312"), local("kai"), local("MKai PRC"), local("STKai"), local("STKaiTi"), local("Kaiti"), local("Kaiti SC"), local("Kaiti TC"), local("Georgia"), url(OEBPS/XXXXXXXXXXXXXXXX), local("DK-KAITI")
+    }
+@font-face {
+    font-family: "yuanti";
+    src: local("幼圆"), local("仿宋"), local("仿宋_GB2312"), local("yuan"), local("STYuan"), local("Yuanti"), local("Yuanti SC"), local("Yuanti TC"), local("DK-XIHEITI"), local("DK-FANGSONG")
+    }
+
