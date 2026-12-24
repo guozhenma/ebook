@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uuid_id" version="2.0">
+    <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+        <dc:identifier opf:scheme="calibre" id="calibre_id">e2f21c64-c95b-40ad-ada8-5f11bb6032a8</dc:identifier>
+        <dc:identifier opf:scheme="uuid" id="uuid_id">e2f21c64-c95b-40ad-ada8-5f11bb6032a8</dc:identifier>
+        <dc:title>随机漫步的傻瓜：发现市场和人生中的隐藏机遇（“不确定性”系列丛书）</dc:title>
+        <dc:creator opf:file-as="[美] 纳西姆·尼古拉斯·塔勒布（Nassim Nicholas Taleb）" opf:role="aut">[美] 纳西姆·尼古拉斯·塔勒布（Nassim Nicholas Taleb）</dc:creator>
+        <dc:contributor opf:file-as="calibre" opf:role="bkp">calibre (8.2.100) [https://calibre-ebook.com]</dc:contributor>
+        <dc:date>2012-06-30T16:00:00+00:00</dc:date>
+        <dc:language>en</dc:language>
+    </metadata>
+    <guide>
+        <reference type="cover" title="Cover" href="cover.jpg"/>
+    </guide>
+</package>
