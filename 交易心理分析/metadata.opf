@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uuid_id" version="2.0">
+    <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+        <dc:identifier opf:scheme="calibre" id="calibre_id">f6c7d0ce-7560-479d-8e84-69f22e570bb6</dc:identifier>
+        <dc:identifier opf:scheme="uuid" id="uuid_id">f6c7d0ce-7560-479d-8e84-69f22e570bb6</dc:identifier>
+        <dc:title>交易心理分析</dc:title>
+        <dc:creator opf:file-as="[美]马克·道格拉斯" opf:role="aut">[美]马克·道格拉斯</dc:creator>
+        <dc:contributor opf:file-as="calibre" opf:role="bkp">calibre (8.2.100) [https://calibre-ebook.com]</dc:contributor>
+        <dc:date>2011-06-18T16:00:00+00:00</dc:date>
+        <dc:description>马克道格拉斯是少数几位合格的交易心理辅导师，他的著作《交易心理分析》是许多人推荐的交易心理分析经典。在《交易心理分析》中，作者一语道破赢家的思考方式，并提供了具体的训练方法。不论你是初入股市的新手，或是股票买卖的老手，如果你想在股市中持续一贯地获利，你都应该读一读这本关于股票交易心理学的书，它会让你超脱输家轮回，晋升为市场赢家。</dc:description>
+        <dc:publisher>epub掌上书苑</dc:publisher>
+        <dc:rights>本电子书由epubBuilder制作生成，欢迎访问http://www.cnepub.com分享交流海量电子书。
+epubBuilder仅供交流使用，未经授权，不得用于商业用途。</dc:rights>
+        <dc:language>en</dc:language>
+        <dc:subject>专业书籍</dc:subject>
+    </metadata>
+    <guide>
+        <reference type="cover" title="Cover" href="cover.jpg"/>
+    </guide>
+</package>
