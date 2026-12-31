@@ -1,0 +1,590 @@
+@page {
+    margin-bottom: 5pt;
+    margin-top: 5pt
+    }
+
+.calibre {
+    display: block;
+    font-size: 1em;
+    margin-bottom: 0;
+    margin-left: 5pt;
+    margin-right: 5pt;
+    margin-top: 0;
+    padding-left: 0;
+    padding-right: 0
+    }
+.calibre1 {
+    display: block
+    }
+.calibre2 {
+    display: block;
+    font-size: 1.83333em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%;
+    text-align: center
+    }
+.calibre3 {
+    font-size: 1em;
+    font-weight: bold;
+    line-height: 1.2
+    }
+.calibre4 {
+    color: #00007f;
+    display: block;
+    font-size: 1.83333em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%;
+    text-align: center
+    }
+.calibre5 {
+    display: block;
+    font-size: 2em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%;
+    text-align: center
+    }
+.calibre6 {
+    display: block;
+    font-size: 1.29167em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%;
+    text-align: center
+    }
+.calibre7 {
+    color: #00007f;
+    display: block;
+    font-size: 1.29167em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%;
+    text-align: center
+    }
+.calibre8 {
+    display: block;
+    font-size: 1.66667em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%;
+    text-align: center
+    }
+.calibre9 {
+    display: block;
+    font-size: 1em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%
+    }
+.calibre10 {
+    font-size: 0.64583em;
+    font-weight: bold
+    }
+.calibre11 {
+    color: #00007f;
+    display: block;
+    font-size: 2em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%;
+    text-align: center
+    }
+.calibre12 {
+    display: block;
+    font-size: 1em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%;
+    text-align: center
+    }
+.calibre13 {
+    font-size: 1em;
+    line-height: 1.2
+    }
+.calibre14 {
+    color: #00007f;
+    display: block;
+    font-size: 1em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%;
+    text-align: center
+    }
+.calibre15 {
+    display: block;
+    font-size: 1.83333em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%
+    }
+.calibre16 {
+    color: #00007f;
+    display: block;
+    font-size: 1.83333em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%
+    }
+.calibre17 {
+    display: block;
+    font-size: 1.29167em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%
+    }
+.calibre18 {
+    color: #4472c4;
+    font-size: 1em;
+    font-weight: bold;
+    line-height: 1.2
+    }
+.calibre19 {
+    color: #00007f;
+    display: block;
+    font-size: 1.29167em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%
+    }
+.calibre20 {
+    color: #4472c4;
+    font-size: 1em;
+    line-height: 1.2
+    }
+.calibre21 {
+    color: #00007f;
+    display: block;
+    font-size: 1em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%
+    }
+.calibre22 {
+    display: block;
+    font-size: 1em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%;
+    text-align: justify
+    }
+.calibre23 {
+    color: #00007f;
+    display: block;
+    font-size: 1em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%;
+    text-align: justify
+    }
+.calibre24 {
+    display: block;
+    font-size: 1.83333em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0%;
+    text-align: justify
+    }
+.calibre25 {
+    display: block;
+    list-style-type: decimal;
+    margin-bottom: 0%;
+    margin-left: 0;
+    margin-right: 0%;
+    margin-top: 0%
+    }
+.calibre26 {
+    display: list-item;
+    font-size: 1em;
+    line-height: 1.2;
+    margin-bottom: 0%;
+    margin-left: 7.69%;
+    margin-right: 0%;
+    margin-top: 0%;
+    text-align: justify;
+    text-indent: 0
+    }
+.calibre27 {
+    color: #00007f;
+    font-size: 1em;
+    line-height: 1.2
+    }
+.calibre28 {
+    display: list-item;
+    font-size: 1em;
+    line-height: 1.2;
+    margin-bottom: 1.23%;
+    margin-left: 7.69%;
+    margin-right: 0%;
+    margin-top: 0%;
+    text-align: justify;
+    text-indent: 0
+    }
+.calibre29 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 28.75pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 91.67%
+    }
+.calibre30 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 29.15pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 93.75%
+    }
+.calibre31 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 28.8pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 93.91%
+    }
+.calibre32 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 29.2pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 92.47%
+    }
+.calibre33 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 28.75pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 91.35%
+    }
+.calibre34 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 29.05pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 95.67%
+    }
+.calibre35 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 28.65pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 96.63%
+    }
+.calibre36 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 29.45pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 28.36em
+    }
+.calibre37 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 28.95pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 95.99%
+    }
+.calibre38 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 28.85pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 93.75%
+    }
+.calibre39 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 29.1pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 93.91%
+    }
+.calibre40 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 29.1pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 92.95%
+    }
+.calibre41 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 28.8pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 96.15%
+    }
+.calibre42 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 28.8pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 95.67%
+    }
+.calibre43 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 29.2pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 96.63%
+    }
+.calibre44 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 29.4pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 94.71%
+    }
+.calibre45 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 28.8pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 93.27%
+    }
+.calibre46 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 29.3pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 95.19%
+    }
+.calibre47 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 28.95pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 27.47em
+    }
+.calibre48 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 33.4pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 27.52em
+    }
+.calibre49 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 28.8pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 92.31%
+    }
+.calibre50 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 28.8pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 93.43%
+    }
+.calibre51 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 29.2pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 93.43%
+    }
+.calibre52 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 46.3pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 27.47em
+    }
+.calibre53 {
+    -aw-left-pos: 3.45pt;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 49.75pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 26.48em
+    }
+.calibre54 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 50.95pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 27.89em
+    }
+.calibre55 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 28.8pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 93.75%
+    }
+.calibre56 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 29pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 96.15%
+    }
+.calibre57 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 28.95pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 96.15%
+    }
+.calibre58 {
+    -aw-left-pos: 5.75pt;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 0;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 96.15%
+    }
+.calibre59 {
+    -aw-left-pos: -4.05pt;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 65.15pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 28.13em
+    }
+.calibre60 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 28.8pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 90.06%
+    }
+.calibre61 {
+    -aw-left-pos: 0;
+    -aw-rel-hpos: column;
+    -aw-rel-vpos: paragraph;
+    -aw-top-pos: 29.1pt;
+    -aw-wrap-type: inline;
+    height: auto;
+    line-height: 1.2;
+    width: 81.57%
+    }
+
